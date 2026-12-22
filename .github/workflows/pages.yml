@@ -25,7 +25,7 @@ jobs:
       # The game is static. Only the archived solver needs npm dependencies.
       - run: node --test test/game.test.cjs
       - run: npm run build
-      - uses: actions/upload-pages-artifact@v4
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: ./dist
 
