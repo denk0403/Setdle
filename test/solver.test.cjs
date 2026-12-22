@@ -3,8 +3,8 @@ const { readFileSync } = require("node:fs");
 const { test } = require("node:test");
 const { runInNewContext } = require("node:vm");
 
-// Exercise the same classic script that dist/index.html loads.
-const script = readFileSync(require.resolve("../dist/index.js"), "utf8");
+// Load the original solver as a classic script.
+const script = readFileSync(require.resolve("../experimentation/dist/index.js"), "utf8");
 const { Card, SetGame, SetGrid, SetSolver } = runInNewContext(
 	script + "\n({ Card, SetGame, SetGrid, SetSolver })"
 );

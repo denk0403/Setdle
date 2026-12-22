@@ -1,12 +1,12 @@
 {
 	"name": "setsolver",
 	"version": "1.0.0",
-	"description": "",
-	"main": "index.js",
+	"description": "Setdle, a daily and endless card-matching puzzle",
 	"scripts": {
-		"start": "tsc --watch --inlineSourceMap --inlineSources",
-		"build": "tsc",
-		"test": "npm run build && node --test"
+		"start": "python3 -m http.server 4173 --bind 127.0.0.1 --directory src",
+		"build": "node -e \"require('node:fs').cpSync('src', 'dist', { recursive: true })\"",
+		"build:solver": "tsc -p experimentation",
+		"test": "npm run build && npm run build:solver && node --test"
 	},
 	"keywords": [
 		"set"
