@@ -5,7 +5,8 @@
 	"main": "index.js",
 	"scripts": {
 		"start": "tsc --watch --inlineSourceMap --inlineSources",
-		"build": "tsc"
+		"build": "tsc",
+		"test": "npm run build && node --test"
 	},
 	"keywords": [
 		"set"
@@ -13,6 +14,7 @@
 	"author": "Dennis Kats",
 	"license": "ISC",
 	"devDependencies": {
-		"typescript": "^4.2.4"
+		"@types/node": "^20.11.1",
+		"typescript": "^7.1.2"
 	}
 }
