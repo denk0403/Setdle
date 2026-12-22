@@ -1,0 +1,17 @@
+{
+	"compilerOptions": {
+		"target": "ES2024",
+		"lib": ["ES2024", "DOM"],
+		"types": [],
+		"module": "ES2022",
+		"moduleResolution": "bundler",
+		"rootDir": ".",
+		"outDir": "./dist",
+		"removeComments": true,
+		"noEmitOnError": true,
+		"strict": true,
+		"noFallthroughCasesInSwitch": true,
+		"skipLibCheck": true
+	},
+	"include": ["index.ts"]
+}

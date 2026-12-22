@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 94" preserveAspectRatio="none">
+  <defs>
+    <pattern id="weave" patternUnits="userSpaceOnUse" width="18" height="18" x="0" y="2">
+      <path d="M0 0 18 18M0 18 18 0" stroke="#91b6dc" stroke-width=".7" opacity=".65"/>
+      <path d="m9 5 4 4-4 4-4-4z" fill="#96c4f2" opacity=".45"/>
+      <circle cx="0" cy="0" r="1.8" fill="#abcdf3"/>
+    </pattern>
+    <g id="corner" stroke="#f9e7bd" stroke-width=".95" fill="none">
+      <path d="M11 32V10h27M11 26Q25 23 28 10"/>
+      <path fill="#f9e7bd" stroke="none" d="m14 13 7 .8-6 6z"/>
+      <circle cx="12" cy="11" r="2.5" fill="#173e6b"/>
+    </g>
+    <g id="wing">
+      <path d="M22 47H60M31 43h22M31 51h22" stroke="#f5e3bc" stroke-width=".9"/>
+      <path fill="#ffe8ad" d="M19 47q5-1 6-7 1 6 6 7-5 1-6 7-1-6-6-7"/>
+      <path d="M54 47q-7-9-9 0 2 9 9 0M54 47l10-7v14z" stroke="#ffe8ad" fill="#214177"/>
+    </g>
+  </defs>
+  <rect width="180" height="94" rx="7" fill="#214881"/>
+  <rect x="4" y="4" width="172" height="86" rx="5" fill="url(#weave)" stroke="#fff0c9" stroke-width="1.35"/>
+  <path d="M26 7h128q0 17 18 17v46q-18 0-18 17H26q0-17-18-17V24q18 0 18-17Z" fill="none" stroke="#f5e3bc" stroke-width=".8"/>
+  <use href="#corner"/><use href="#corner" transform="translate(180) scale(-1 1)"/>
+  <use href="#corner" transform="translate(0 94) scale(1 -1)"/><use href="#corner" transform="translate(180 94) scale(-1)"/>
+  <use href="#wing"/><use href="#wing" transform="translate(180) scale(-1 1)"/>
+  <g transform="translate(90 47)">
+    <path d="M0-34Q6-24 16-24L22-15Q24-6 36 0 24 6 22 15L16 24Q6 24 0 34-6 24-16 24L-22 15Q-24 6-36 0-24-6-22-15L-16-24Q-6-24 0-34Z" fill="#183869" stroke="#ffebbb" stroke-width="1.4"/>
+    <circle r="22" fill="#234780" stroke="#ffe8bc" stroke-width="1.3"/>
+    <circle r="19" fill="none" stroke="#ffe8bc" stroke-width=".9" stroke-dasharray="1.6 3.4"/>
+    <path d="m0-18 4 11 8-5-5 8 11 4-11 4 5 8-8-5-4 11-4-11-8 5 5-8-11-4 11-4-5-8 8 5Z" fill="#ffdf96"/>
+    <path fill="#234780" d="M0-9 5 0 0 9-5 0Z"/>
+    <path fill="#ffdf96" d="m0-30 3 4-3 2-3-2zm0 60 3-4-3-2-3 2zM-31 0l5-3 2 3-2 3zm62 0-5-3-2 3 2 3z"/>
+  </g>
+</svg>
