@@ -61,7 +61,9 @@ npm test
 
 In the repository, open **Settings → Pages** and select **GitHub Actions** under **Build and deployment → Source**. Push to `main` or run **Deploy Setdle to GitHub Pages** manually from the **Actions** tab on `main`.
 
-The [Pages workflow](.github/workflows/pages.yml) runs the game tests, builds the site, and publishes `dist/`. The deployment summary shows the live URL. All assets use relative paths, so the game works under the repository's project URL.
+The [Pages workflow](.github/workflows/pages.yml) runs the game tests, builds the site, and publishes `dist/`. The deployment summary shows the live URL. The game loads its assets using relative paths.
+
+Shared links use a [preview image](src/setdle.jpg) with the example set from the instructions. If the domain or repository name changes, update the absolute URLs for the canonical link, Open Graph, and X cards in [src/index.html](src/index.html).
 
 ## Licenses
 
